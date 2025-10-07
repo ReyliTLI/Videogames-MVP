@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catálogo de Videojuegos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🎮 Catálogo de Videojuegos</h1>
+  </header>
+
+  <main>
+    <section id="game-form">
+      <h2>Agregar Videojuego</h2>
+      <input type="text" id="game-title" placeholder="Título del juego" />
+      <input type="text" id="game-genre" placeholder="Género" />
+      <button id="add-game">Agregar</button>
+    </section>
+
+    <section id="game-list">
+      <h2>Lista de Juegos</h2>
+      <ul id="games"></ul>
+    </section>
+  </main>
+
+  <script src="js/model.js"></script>
+  <script src="js/view.js"></script>
+  <script src="js/presenter.js"></script>
+</body>
+</html>
